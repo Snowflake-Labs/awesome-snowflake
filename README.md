@@ -63,6 +63,7 @@ Active on Twitter and focused on Snowflake - sorted by follower count:
 - [Apache Beam](https://beam.apache.org/documentation/io/built-in/snowflake/)
 - [Apache Superset](https://superset.apache.org/docs/databases/snowflake)
 - [dbt](https://blog.getdbt.com/how-we-configure-snowflake/)
+- [sap-calcview-to-dbt](https://github.com/jinya-tonai/sap-calcview-to-dbt) - Converts SAP HANA graphical calculation views into Snowflake SQL and dbt projects for SAP BW/HANA to Snowflake migrations.
 - [Terraform](https://github.com/chanzuckerberg/terraform-provider-snowflake)
 
 ### UDFs/Procedures
