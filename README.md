@@ -3,6 +3,7 @@
 > A curated list of awesome resources about Snowflake
 
 ## Community and content
+* [SnowLeak](https://snowcheck.dkvv.click) - Browser-local analyzer for Snowflake QUERY_HISTORY and WAREHOUSE_METERING_HISTORY CSV exports that flags idle warehouses, remote spills, short-query oversizing, and cloud services overages
 
 Main links for community and content, remember to subscribe:
 
